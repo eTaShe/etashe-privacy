@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية - eTaShe Tunnel VPN</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#0A0B10;color:#EDEFF7;margin:0;line-height:1.85}
+  main{max-width:780px;margin:0 auto;padding:24px 18px 56px}
+  h1{font-size:26px;color:#FF7A45;margin:0 0 6px}
+  h2{font-size:18px;margin:28px 0 6px;color:#FF7A45}
+  p,li{font-size:15.5px;margin:6px 0}
+  ul{padding-inline-start:22px}
+  .meta{color:#9AA0B5;font-size:13px}
+  section{margin-top:0}
+  section#en{border-top:1px solid #272B3A;margin-top:44px;padding-top:30px}
+  a{color:#FF7A45;word-break:break-word}
+  code{background:#161926;padding:1px 6px;border-radius:5px;font-size:13px;direction:ltr;unicode-bidi:embed}
+  .nav a{display:inline-block;border:1px solid #272B3A;border-radius:20px;padding:3px 14px;margin:0 0 0 8px;font-size:13px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+
+<p class="nav"><a href="#ar">العربية</a> <a href="#en">English</a></p>
+
+<section id="ar" dir="rtl" lang="ar">
+<h1>سياسة الخصوصية - eTaShe Tunnel VPN</h1>
+<p class="meta">آخر تحديث: 28 نوفمبر 2026 | النسخة الإنجليزية في الأسفل</p>
+<p>تطبيق eTaShe Tunnel VPN (اسم الحزمة <code>com.etashe.vpn</code>) من تطوير eTaShe. توضح هذه الصفحة ما البيانات التي يستخدمها التطبيق وكيف.</p>
+
+<h2>1. كيف يعمل التطبيق</h2>
+<p>يستخدم التطبيق خدمة VPN في أندرويد (VpnService) لتمرير اتصال الإنترنت في جهازك عبر السيرفر الذي تختاره من القائمة. السيرفرات ومعلومات اتصالها يحددها المطور. أثناء الاتصال تمر حركة الإنترنت الخاصة بك عبر ذلك السيرفر. يطلب أندرويد منك إذن VPN، ولا يطلبه التطبيق إلا بعد موافقتك على الإفصاح داخل التطبيق.</p>
+
+<h2>2. البيانات التي يستخدمها التطبيق</h2>
+<ul>
+<li><b>إعدادات السيرفرات (Google Firebase Firestore):</b> يقرأ التطبيق قائمة السيرفرات والإعدادات وإعدادات الإعلانات وإشعارات المطور من Firestore. هذه قراءة فقط، ولا يوجد حساب مستخدم ولا تسجيل دخول، ولا يرسل التطبيق بياناتك الشخصية إلى Firestore. كأي اتصال بالإنترنت، تستقبل Google عنوان IP وبيانات الطلب التقنية المعتادة.</li>
+<li><b>الإعلانات (Google AdMob):</b> يعرض التطبيق إعلانات. تجمع AdMob معرّف الإعلانات (Advertising ID) وعنوان IP وبيانات عن الجهاز والتطبيق وعن تفاعلك مع الإعلانات، لعرض الإعلانات وقياس أدائها ومنع الاحتيال. يمكنك إعادة ضبط معرّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات جهازك (Google ثم الإعلانات).</li>
+<li><b>فحص الاتصال:</b> بعد الاتصال، يرسل التطبيق طلباً بسيطاً عبر النفق إلى <span dir="ltr">connectivitycheck.gstatic.com</span> (خدمة فحص اتصال من Google) للتأكد من أن الإنترنت يعمل. لا يحتوي الطلب على بيانات شخصية.</li>
+<li><b>خوادم DNS:</b> يستخدم التطبيق خوادم DNS العامة <span dir="ltr">1.1.1.1</span> (Cloudflare) و<span dir="ltr">8.8.8.8</span> (Google) لتحويل أسماء المواقع إلى عناوين.</li>
+<li><b>على جهازك فقط:</b> يحفظ التطبيق محلياً اختياراتك (آخر سيرفر وإعداد اخترته)، وموافقتك على الإفصاح، ونسخة من الإعدادات المنزّلة، وحالة الإعدادات التي فشلت، ومفتاح السيرفر الذي تم الاتصال به عبر SSH، وإشعارات المطور التي ظهرت لك. لا ترسل هذه البيانات إلى أي جهة، وتُمسح عند مسح بيانات التطبيق أو حذفه.</li>
+<li><b>الإشعارات والعمل في الخلفية:</b> يعرض التطبيق إشعار حالة الاتصال، ويتحقق دورياً (تقريباً كل 15 دقيقة) من إشعارات المطور في Firestore ليعرضها لك إذا سمحت بالإشعارات.</li>
+</ul>
+
+<h2>3. سجل التصفح</h2>
+<p>لا نسجّل ولا نحفظ المواقع أو الصفحات التي تزورها أو محتوى اتصالاتك، ولا يرسل التطبيق أي سجل تصفح لأي جهة. لا يحتوي التطبيق على أدوات تحليلات (Analytics) ولا على تقارير أعطال.</p>
+<p>تنبيه: لا نتحكم في سياسات التسجيل لدى جهات خارجية. السيرفر الذي تتصل به يمر عبره اتصالك، وقد يرى مشغّل السيرفر بيانات الاتصال تقنياً. المواقع التي تزورها ترى عنوان السيرفر بدلاً من عنوانك. التطبيق لا يضمن إخفاء الهوية بالكامل ولا يحميك من كل المخاطر.</p>
+
+<h2>4. الأذونات ولماذا نطلبها</h2>
+<ul>
+<li><b>INTERNET:</b> للاتصال بالسيرفرات وتحميل الإعدادات والإعلانات.</li>
+<li><b>ACCESS_NETWORK_STATE:</b> لمعرفة حالة شبكة الجهاز والاتصال بها.</li>
+<li><b>VPN (يطلبه أندرويد عبر نافذة النظام):</b> لإنشاء نفق VPN وتمرير الاتصال عبر السيرفر المختار.</li>
+<li><b>FOREGROUND_SERVICE و FOREGROUND_SERVICE_SPECIAL_USE:</b> لإبقاء الاتصال شغالاً في الخلفية مع إشعار ظاهر.</li>
+<li><b>POST_NOTIFICATIONS:</b> لعرض إشعار حالة الاتصال وإشعارات المطور.</li>
+<li><b>أذونات تضيفها مكتبات Google للإعلانات (AD_ID و ACCESS_ADSERVICES_*) و WAKE_LOCK:</b> لتمكين معرّف الإعلانات في AdMob، ولإكمال المهام في الخلفية.</li>
+</ul>
+
+<h2>5. المشاركة مع جهات أخرى</h2>
+<p>تصل بعض البيانات إلى خدمات Google التي يستخدمها التطبيق، وهي Firebase وAdMob، وتخضع لسياساتها:</p>
+<ul>
+<li>سياسة خصوصية Google: <a href="https://policies.google.com/privacy" dir="ltr">https://policies.google.com/privacy</a></li>
+<li>خصوصية Firebase: <a href="https://firebase.google.com/support/privacy" dir="ltr">https://firebase.google.com/support/privacy</a></li>
+</ul>
+<p>كما تمر حركة الإنترنت التي تنشئها أنت عبر السيرفر الذي تتصل به، لأن هذا هو عمل الـVPN.</p>
+
+<h2>6. لا نبيع بياناتك</h2>
+<p>لا نبيع بياناتك الشخصية ولا نؤجرها لأي طرف.</p>
+
+<h2>7. الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال دون 13 عاماً، ولا نجمع عمداً بيانات عنهم.</p>
+
+<h2>8. حقوقك</h2>
+<ul>
+<li>لا يوجد لدينا حساب أو بيانات شخصية مخزنة عنك على سيرفراتنا. ما يُحفظ على جهازك يمكنك حذفه بمسح بيانات التطبيق أو حذفه.</li>
+<li>يمكنك إيقاف الإعلانات المخصصة وإعادة ضبط معرّف الإعلانات من إعدادات جهازك.</li>
+<li>يمكنك سحب إذن VPN أو الإشعارات في أي وقت من إعدادات أندرويد.</li>
+<li>لأي سؤال أو طلب حذف أو استفسار عن بياناتك، راسلنا على البريد في الأسفل.</li>
+</ul>
+
+<h2>9. تغييرات على السياسة</h2>
+<p>إذا تغيرت هذه السياسة سنحدّث تاريخ "آخر تحديث" أعلاه وننشر النسخة الجديدة في هذه الصفحة.</p>
+
+<h2>10. التواصل</h2>
+<p>للأسئلة وطلبات الحذف: <a href="mailto:etashe.vpn@gmail.com" dir="ltr">etashe.vpn@gmail.com</a></p>
+</section>
+
+<section id="en" dir="ltr" lang="en">
+<h1>Privacy Policy - eTaShe Tunnel VPN</h1>
+<p class="meta">Last updated: November 28, 2026 | الإصدار العربي في الأعلى</p>
+<p>eTaShe Tunnel VPN (package name <code>com.etashe.vpn</code>) is developed by eTaShe. This page explains what data the app uses and how.</p>
+
+<h2>1. How the app works</h2>
+<p>The app uses Android's VPN service (VpnService) to route your device's internet connection through the server you pick from the list. The servers and their connection details are chosen by the developer. While connected, your internet traffic passes through that server. Android asks you for VPN permission, and the app only asks after you accept the in-app disclosure.</p>
+
+<h2>2. Data the app uses</h2>
+<ul>
+<li><b>Server configuration (Google Firebase Firestore):</b> the app reads the server list, settings, ad settings and developer notices from Firestore. This is read-only. There are no user accounts or sign-in, and the app does not send your personal data to Firestore. As with any internet connection, Google receives your IP address and standard technical request data.</li>
+<li><b>Ads (Google AdMob):</b> the app shows ads. AdMob collects the Advertising ID, IP address, device and app data, and your interactions with ads, to serve ads, measure performance and prevent fraud. You can reset your Advertising ID or turn off ad personalization in your device settings (Google, then Ads).</li>
+<li><b>Connection check:</b> after connecting, the app sends a simple request through the tunnel to <span dir="ltr">connectivitycheck.gstatic.com</span> (a Google connectivity check service) to confirm the internet works. The request contains no personal data.</li>
+<li><b>DNS servers:</b> the app uses the public DNS resolvers <span dir="ltr">1.1.1.1</span> (Cloudflare) and <span dir="ltr">8.8.8.8</span> (Google) to turn website names into addresses.</li>
+<li><b>Stored on your device only:</b> your last selected server and configuration, your consent to the disclosure, a cached copy of the downloaded configuration, which configurations recently failed, the SSH host key of servers you connected to, and which developer notices you have already seen. This data is not sent anywhere and is removed when you clear the app data or uninstall it.</li>
+<li><b>Notifications and background work:</b> the app shows a connection status notification and periodically (about every 15 minutes) checks Firestore for developer notices, to show them if you allowed notifications.</li>
+</ul>
+
+<h2>3. Browsing logs</h2>
+<p>We do not log or store the websites or pages you visit or the content of your communications, and the app does not send any browsing log to anyone. The app contains no analytics tools and no crash reporting.</p>
+<p>Note: we do not control the logging policies of third parties. The server you connect to carries your traffic, and its operator may technically see connection data. Websites you visit see the server's address instead of yours. The app does not guarantee full anonymity and does not protect you from every risk.</p>
+
+<h2>4. Permissions and why we ask</h2>
+<ul>
+<li><b>INTERNET:</b> to connect to servers and load configuration and ads.</li>
+<li><b>ACCESS_NETWORK_STATE:</b> to see the device's network status and connect to it.</li>
+<li><b>VPN (requested by Android through a system dialog):</b> to create the VPN tunnel and route traffic through the selected server.</li>
+<li><b>FOREGROUND_SERVICE and FOREGROUND_SERVICE_SPECIAL_USE:</b> to keep the connection running in the background with a visible notification.</li>
+<li><b>POST_NOTIFICATIONS:</b> to show the connection status notification and developer notices.</li>
+<li><b>Permissions added by Google's ads libraries (AD_ID, ACCESS_ADSERVICES_*) and WAKE_LOCK:</b> to enable the Advertising ID for AdMob and to finish background tasks.</li>
+</ul>
+
+<h2>5. Sharing with other parties</h2>
+<p>Some data reaches the Google services the app uses, Firebase and AdMob, under their policies:</p>
+<ul>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Firebase privacy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+</ul>
+<p>The internet traffic you generate also passes through the server you connect to, because that is how a VPN works.</p>
+
+<h2>6. We do not sell your data</h2>
+<p>We do not sell or rent your personal data to anyone.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed to children under 13, and we do not knowingly collect data from them.</p>
+
+<h2>8. Your rights</h2>
+<ul>
+<li>We hold no account or personal data about you on our servers. You can delete what is stored on your device by clearing the app data or uninstalling the app.</li>
+<li>You can turn off personalized ads and reset your Advertising ID in your device settings.</li>
+<li>You can withdraw VPN or notification permission at any time in Android settings.</li>
+<li>For questions, deletion requests or any inquiry about your data, email us at the address below.</li>
+</ul>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, we will update the "Last updated" date above and publish the new version on this page.</p>
+
+<h2>10. Contact</h2>
+<p>Questions and deletion requests: <a href="mailto:etashe.vpn@gmail.com">etashe.vpn@gmail.com</a></p>
+</section>
+
+</main>
+</body>
+</html>
